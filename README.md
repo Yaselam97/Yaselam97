@@ -25,7 +25,40 @@
   <img src="https://skillicons.dev/icons?i=cs,dotnet,py,django,js,bootstrap,sqlite,sklearn,git&theme=dark" alt="Tech stack"/>
 </p>
 
-### 🚀 Featured projects
+### 🏗️ What I build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏪 Retail systems**<br/>
+Point-of-sale, inventory and store operations in C# / .NET
+
+</td>
+<td width="50%" valign="top">
+
+**💳 Payment transactions**<br/>
+Transaction processing and money flows for retail
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚚 AI-driven logistics**<br/>
+Advanced logistics solutions powered by AI
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 Robotics & automation**<br/>
+Automating physical and business processes end to end
+
+</td>
+</tr>
+</table>
+
+### 🚀 Featured open-source projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -36,4 +69,14 @@
 
 ### 📈 Contribution activity in 3D
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./dist/snake.svg"/>
+  <img src="./dist/snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
+</picture>
