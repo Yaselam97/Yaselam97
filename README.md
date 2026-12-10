@@ -62,6 +62,7 @@ Automating physical and business processes end to end
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🛍️ [**atlas**](https://github.com/Yaselam97/atlas) | Full-stack e-commerce: storefront with 3D hero and 5 languages, checkout, order tracking and an admin back office with JWT auth | C# · ASP.NET Core · PostgreSQL · React |
 | 🧬 [**ML_Parkinson**](https://github.com/Yaselam97/ML_Parkinson) | Detects Parkinson's disease from voice measurements: Logistic Regression, KNN, SVM and Random Forest with stratified split and grid-search tuning | Python · scikit-learn |
 | ⚽ [**PLAYGENOME**](https://github.com/Yaselam97/PLAYGENOME) | Uncovers hidden playing styles among Serie A starters with PCA + K-Means and matches them to team profiles | Python · scikit-learn · pandas |
 | 🍽️ [**fullstack_restaurante**](https://github.com/Yaselam97/fullstack_restaurante) | Full stack restaurant web app: Django backend and admin, JavaScript + Bootstrap frontend | Django · JavaScript · Bootstrap |
