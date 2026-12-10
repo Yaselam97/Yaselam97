@@ -1,4 +1,4 @@
-name: GitHub-Profile-3D-Contrib
+name: Profile graphics
 
 on:
   schedule:
@@ -13,15 +13,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+
+      # 3D contribution graph + language chart.
+      # PROFILE_3D_TOKEN (optional, read-only) adds private repositories, so C# shows up.
       - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_3D_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      # Snake eating the contribution grid
+      - uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#7c3aed
+            dist/snake-dark.svg?palette=github-dark&color_snake=#a78bfa
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          if git commit -m "chore: update 3D contribution graph"; then
+          if git commit -m "chore: update profile graphics"; then
             git push
           fi
