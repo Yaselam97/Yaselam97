@@ -19,7 +19,8 @@ jobs:
           GH_TOKEN: ${{ secrets.PROFILE_3D_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           case "$GH_TOKEN" in ghp_*) echo "token type: classic";; github_pat_*) echo "token type: fine-grained";; ghs_*) echo "token type: default actions token";; *) echo "token type: unknown";; esac
-          gh api -i user 2>/dev/null | grep -i "^x-oauth-scopes" || true
+          echo "scopes: $(curl -sI -H "Authorization: token $GH_TOKEN" https://api.github.com/user | grep -i '^x-oauth-scopes' | cut -d: -f2-)"
+          echo "private repos visible: $(gh api 'user/repos?visibility=private&per_page=100' --jq 'length')"
           gh api graphql -f query='query { viewer { login } user(login: "Yaselam97") { contributionsCollection { totalCommitContributions restrictedContributionsCount commitContributionsByRepository(maxRepositories: 100) { repository { isPrivate primaryLanguage { name } } contributions { totalCount } } } } }' \
             --jq '"viewer: \(.data.viewer.login)", (.data.user.contributionsCollection | "total commits: \(.totalCommitContributions)  restricted(hidden): \(.restrictedContributionsCount)", (.commitContributionsByRepository[] | "private=\(.repository.isPrivate) lang=\(.repository.primaryLanguage.name // "none") commits=\(.contributions.totalCount)"))' || echo "query failed"
 
