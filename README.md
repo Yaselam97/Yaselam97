@@ -22,7 +22,7 @@
 ### 🛠️ Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,django,js,bootstrap,sqlite,sklearn,git&theme=dark" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,react,py,django,js,threejs,sklearn,git&theme=dark" alt="Tech stack"/>
 </p>
 
 ### 🏗️ What I build
