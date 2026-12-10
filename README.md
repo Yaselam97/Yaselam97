@@ -70,9 +70,9 @@ Automating physical and business processes end to end
 ### 📈 Contribution activity in 3D
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg?v=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg?v=2"/>
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D contribution graph"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/graph-3d-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/graph-3d-light.svg"/>
+  <img src="./profile-3d-contrib/graph-3d-dark.svg" width="100%" alt="3D contribution graph"/>
 </picture>
 
 <picture>
