@@ -14,15 +14,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Diagnostics (temporary, prints no repo names)
-        env:
-          GH_TOKEN: ${{ secrets.PROFILE_3D_TOKEN || secrets.GITHUB_TOKEN }}
-          HAS_PAT: ${{ secrets.PROFILE_3D_TOKEN != '' }}
-        run: |
-          echo "custom token present: $HAS_PAT"
-          gh api graphql -f query='query { viewer { login } user(login: "Yaselam97") { contributionsCollection { totalCommitContributions restrictedContributionsCount commitContributionsByRepository(maxRepositories: 100) { repository { isPrivate primaryLanguage { name } } contributions { totalCount } } } } }' \
-            --jq '.data.user.contributionsCollection | "total commits: \(.totalCommitContributions)  restricted(hidden): \(.restrictedContributionsCount)", (.commitContributionsByRepository[] | "private=\(.repository.isPrivate) lang=\(.repository.primaryLanguage.name // "none") commits=\(.contributions.totalCount)")' || echo "query failed"
-
       # 3D contribution graph + language chart.
       # PROFILE_3D_TOKEN (optional, read-only) adds private repositories, so C# shows up.
       - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
