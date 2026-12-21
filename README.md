@@ -17,7 +17,7 @@
 - 💻 **Full stack developer**: C# / .NET, Python, web apps and data
 - 🏪 Building **retail & payment transaction systems** in C# / .NET
 - 🤖 Designing **AI-driven logistics, robotics and automation** solutions
-- 🔒 Most of this work is in private repositories — happy to walk through it on a call
+- 🔒 Most of this work is in private repositories 
 
 ### 🛠️ Tech stack
 
